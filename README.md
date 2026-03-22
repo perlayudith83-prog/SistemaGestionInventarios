@@ -42,30 +42,6 @@ ProyectoPOS/
 
 ---
 
-## ▶️ Cómo ejecutar el proyecto
-
-1. Clonar el repositorio:
-
-git clone https://github.com/tu-usuario/proyecto-pos-java.git
-
-
-2. Entrar a la carpeta:
-
-cd proyecto-pos-java
-
-
-3. Compilar el programa:
-
-javac Main.java
-
-
-4. Ejecutar:
-
-java Main
-
-
----
-
 ## 🧪 Ejemplo de uso
 
 
@@ -114,7 +90,7 @@ Compra realizada con éxito.
 
 ## 👩‍💻 Autor
 
-Proyecto desarrollado por: **[Tu Nombre]**
+Proyecto desarrollado por: **Perla Yudith Delgadillo Navarro**
 
 ---
 
